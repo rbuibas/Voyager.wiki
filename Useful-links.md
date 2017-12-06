@@ -9,3 +9,9 @@
 ## Voyager Technical Manual
 * http://www.cygnus-x1.net/links/lcars/star-trek-voyager-technical-manual.php
 
+## Others
+### Trie (Digital Tree)
+* https://en.wikipedia.org/wiki/Trie
+* https://medium.freecodecamp.org/trie-prefix-tree-algorithm-ee7ab3fe3413
+* http://www.geeksforgeeks.org/trie-insert-and-search/
+* https://www.hackerrank.com/challenges/ctci-contacts/problem
